@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Meus 30 Anos | Convite Especial</title>
+<link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@600&family=Montserrat:wght@300;400;600&display=swap" rel="stylesheet">
+<style>
+:root {
+--rosa-claro: #fff0f3;
+--rosa-medio: #f48fb1;
+--rosa-escuro: #ad4f6b;
+--texto: #4a4a4a;
+}
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+body {
+font-family: 'Montserrat', sans-serif;
+background-color: var(--rosa-claro);
+color: var(--texto);
+line-height: 1.6;
+}
+
+/* Menu de Navegação */
+nav {
+position: sticky;
+top: 0;
+background: rgba(255, 255, 255, 0.9);
+padding: 15px;
+text-align: center;
+box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+z-index: 1000;
+}
+
+nav a {
+text-decoration: none;
+color: var(--rosa-escuro);
+margin: 0 10px;
+font-weight: 600;
+font-size: 0.9rem;
+text-transform: uppercase;
+}
+
+/* Seções */
+header {
+height: 60vh;
+display: flex;
+flex-direction: column;
+justify-content: center;
+align-items: center;
+text-align: center;
+background: linear-gradient(rgba(255,240,243,0.7), rgba(255,240,243,0.7)), url('https://images.unsplash.com/photo-1530103862676-fa8c9134ba18?ixlib=rb-1.2.1&auto=format&fit=crop&w=1350&q=80');
+background-size: cover;
+background-position: center;
+}
+
+h1 {
+font-family: 'Dancing Script', cursive;
+font-size: 4rem;
+color: var(--rosa-escuro);
+margin-bottom: 10px;
+}
+
+.section {
+padding: 60px 20px;
+max-width: 800px;
+margin: 0 auto;
+text-align: center;
+border-bottom: 1px solid #fce4ec;
+}
+
+h2 {
+font-family: 'Dancing Script', cursive;
+font-size: 2.5rem;
+color: var(--rosa-medio);
+margin-bottom: 20px;
+}
+
+.btn-link {
+display: inline-block;
+padding: 12px 25px;
+background-color: var(--rosa-medio);
+color: white;
+text-decoration: none;
+border-radius: 30px;
+transition: 0.3s;
+margin-top: 15px;
+}
+
+.btn-link:hover {
+background-color: var(--rosa-escuro);
+}
+
+.info-card {
+background: white;
+padding: 20px;
+border-radius: 15px;
+box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+display: inline-block;
+width: 100%;
+max-width: 400px;
+}
+
+.gift-list {
+list-style: none;
+padding: 0;
+text-align: left;
+display: inline-block;
+}
+
+.gift-list li {
+padding: 8px 0;
+border-bottom: 1px dashed #f8bbd0;
+}
+
+.dress-code-box {
+background-color: #fce4ec;
+padding: 30px;
+border-radius: 20px;
+font-style: italic;
+}
+
+footer {
+padding: 40px;
+text-align: center;
+font-size: 0.8rem;
+color: var(--rosa-medio);
+}
+</style>
+</head>
+<body>
+
+<nav>
+<a href="#inicio">Início</a>
+<a href="#endereco">Endereço</a>
+<a href="#traje">Traje</a>
+<a href="#presentes">Presentes</a>
+</nav>
+
+<header id="inicio">
+<h1>Meus 30 Anos</h1>
+<p>Prepare o coração para uma noite inesquecível!</p>
+</header>
+
+<section class="section" id="endereco">
+<h2>Onde a festa acontece</h2>
+<p>Mal posso esperar para te ver lá!</p>
+<br>
+<a href="https://share.google/43KCiocDdGtKJRNic" target="_blank" class="btn-link">Ver localização no Google Maps</a>
+</section>
+
+<section class="section" id="traje">
+<h2>Traje</h2>
+<div class="dress-code-box">
+<p><strong>Traje Fino / Elegante</strong></p>
+<br>
+<p>“Queremos uma noite especial e cheia de estilo!<br>Sugerimos looks elegantes”</p>
+</div>
+</section>
+
+<section class="section" id="presentes">
+<h2>Guia de Presentes</h2>
+<p>Para quem perguntou, aqui estão algumas referências:</p>
+<br>
+<div class="info-card">
+<ul class="gift-list">
+<li>👠 <strong>Calçados:</strong> Tamanho 37</li>
+<li>👖 <strong>Partes Inferiores:</strong> Tamanho 38</li>
+<li>👚 <strong>Partes Superiores:</strong> Tamanho M</li>
+</ul>
+</div>
+</section>
+
+<footer>
+<p>Feito com carinho para celebrar essa nova década.</p>
+</footer>
+
+</body>
+</html>
+
